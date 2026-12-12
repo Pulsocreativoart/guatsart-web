@@ -9,6 +9,7 @@ import { artworks, exhibitionNotes } from "@/data/content";
 
 import { ArtworkRail } from "./ArtworkRail";
 import { ContactForm } from "./ContactForm";
+import { Footer01 } from "./Footer01";
 import { Header } from "./Header";
 import { Hero } from "./Hero";
 
@@ -123,6 +124,7 @@ export function HomePage() {
           <a href="#inicio">Volver arriba <ArrowIcon direction="up" /></a>
         </div>
       </footer>
+      <Footer01 />
     </>
   );
 }
